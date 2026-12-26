@@ -17,13 +17,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegCIT168/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegCIT168: CIT168 Subcortical
-Atlas for the 'ggsegverse' Ecosystem*. R package version 0.0.0.9000,
+Atlas for the 'ggsegverse' Ecosystem*. R package version 0.1.0,
 <https://github.com/ggsegverse/ggsegCIT168>.
 
     @Manual{,
       title = {ggsegCIT168: CIT168 Subcortical Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 0.0.0.9000},
+      note = {R package version 0.1.0},
       url = {https://github.com/ggsegverse/ggsegCIT168},
     }
