@@ -18,3 +18,4 @@ jobs:
       # needs the r-universe. Remove once that version is on CRAN.
       extra-repositories: https://ggsegverse.r-universe.dev
       readme-file: README.qmd
+    secrets: inherit
