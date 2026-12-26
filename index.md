@@ -1,6 +1,6 @@
 # ggsegCIT168
 
-The CIT168 probabilistic subcortical atlas for the ggseg ecosystem.
+The CIT168 probabilistic subcortical atlas for the ggsegverse.
 
 Pauli and colleagues built CIT168 from high-resolution 7 Tesla Human
 Connectome Project data. It gives 14 structures per hemisphere: the

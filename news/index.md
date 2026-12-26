@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegCIT168 0.1.1
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegCIT168 0.1.0
 
 - `cit168` is rebuilt with the current ggseg.extra pipeline as an S7
