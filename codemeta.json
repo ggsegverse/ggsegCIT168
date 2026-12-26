@@ -7,7 +7,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegCIT168",
   "issueTracker": "https://github.com/ggsegverse/ggsegCIT168/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -156,7 +156,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "797.381KB",
+  "fileSize": "797.455KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegCIT168/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegCIT168/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegCIT168/actions/workflows/R-CMD-check.yaml",
