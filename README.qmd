@@ -81,6 +81,7 @@ pak::pak("ggsegverse/ggsegCIT168")
 #| label: plot-2d
 #| fig-height: 6
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCIT168)
 
 plot(cit168())
