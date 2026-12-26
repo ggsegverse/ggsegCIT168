@@ -12,3 +12,7 @@ permissions: read-all
 jobs:
   R-CMD-check:
     uses: ggsegverse/.github/.github/workflows/R-CMD-check.yaml@main
+    with:
+      # ggseg's floor names a ggseg.formats newer than CRAN's; resolution
+      # needs the r-universe. Remove once that version is on CRAN.
+      extra-repositories: https://ggsegverse.r-universe.dev

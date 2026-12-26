@@ -18,6 +18,9 @@ jobs:
   pkgdown:
     uses: ggsegverse/.github/.github/workflows/pkgdown.yaml@main
     with:
+      # ggseg's floor names a ggseg.formats newer than CRAN's; resolution
+      # needs the r-universe. Remove once that version is on CRAN.
+      extra-repositories: https://ggsegverse.r-universe.dev
       # ggseg.docs supplies the shared pkgdown template, declared in
       # DESCRIPTION as Config/Needs/website.
       extra-packages: |

@@ -14,4 +14,8 @@ permissions:
 jobs:
   code-quality:
     uses: ggsegverse/.github/.github/workflows/code-quality.yaml@main
+    with:
+      # ggseg's floor names a ggseg.formats newer than CRAN's; resolution
+      # needs the r-universe. Remove once that version is on CRAN.
+      extra-repositories: https://ggsegverse.r-universe.dev
     secrets: inherit
