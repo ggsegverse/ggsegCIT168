@@ -155,15 +155,8 @@ hit <- arr > 0L
 out[hit] <- arr[hit] + id_offset
 RNifti::writeNifti(RNifti::asNifti(out, reference = vol), shifted)
 
-# The published volume is right-handed (RAS); mni152.register.dat assumes
-# LAS, so the grid is reordered first. World positions do not change.
-shifted_las <- reorient_volume(
-  shifted,
-  file.path(work_dir, "cit168_offset_las.nii.gz")
-)
-
 merged <- prepare_subcortical_mni152(
-  input_volume = shifted_las,
+  input_volume = shifted,
   labels = lut$idx,
   lut = lut,
   output_file = file.path(work_dir, "cit168_in_aseg.nii.gz")
