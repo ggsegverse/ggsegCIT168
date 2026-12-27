@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-The CIT168 probabilistic subcortical atlas for the ggsegverse.
+The CIT168 probabilistic subcortical and amygdala atlases for the ggsegverse.
 
 Pauli and colleagues built CIT168 from high-resolution 7 Tesla Human
 Connectome Project data. It gives 14 structures per hemisphere: the striatum
@@ -38,11 +38,23 @@ match the source: `Pu_Left`, `SNc_PBP_VTA_Right`. The `region` column is those
 stripped of the hemisphere and lower-cased (`pu`, `snc pbp vta`), and a `name`
 column carries the spelled-out structure name for printing.
 
+`cit168_amygdala()` adds Tyszka and Pauli's amygdala nuclei from the same
+template: 10 structures per hemisphere, each voxel taking the nucleus with the
+highest probability where it reaches 0.25, with the colours of the published
+label file. Its data are distributed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so derived
+figures and data carry the same share-alike terms.
+
 ## Atlas Citation
 
 > Pauli WM, Nili AN, Tyszka JM (2018). "A high-resolution probabilistic in
 > vivo atlas of human subcortical brain nuclei." *Scientific Data*, 5, 180063.
 > DOI: [10.1038/sdata.2018.63](https://doi.org/10.1038/sdata.2018.63)
+
+> Tyszka JM, Pauli WM (2016). "In vivo delineation of subdivisions of the
+> human amygdaloid complex in a high-resolution group template."
+> *Human Brain Mapping*, 37(11), 3979-3998.
+> DOI: [10.1002/hbm.23289](https://doi.org/10.1002/hbm.23289)
 
 If you use this atlas in your work, please cite both the original atlas publication
 and the ggseg package:
@@ -85,6 +97,12 @@ library(ggseg.formats)
 library(ggsegCIT168)
 
 plot(cit168())
+```
+
+```{r}
+#| label: plot-2d-amygdala
+#| fig-height: 6
+plot(cit168_amygdala())
 ```
 
 ## Code of Conduct
