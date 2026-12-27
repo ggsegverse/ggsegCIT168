@@ -4,6 +4,7 @@
   "identifier": "ggsegCIT168",
   "description": "CIT168 probabilistic atlases for the 'ggsegverse': the subcortical atlas (Pauli et al. 2018) covering the striatum, pallidum and the small midbrain and diencephalic nuclei, and the amygdala nuclei atlas (Tyszka and Pauli 2016). Provides 'ggseg_atlas' objects with 2D polygon geometry and 3D mesh data for use with 'ggseg' and 'ggseg3d'.",
   "name": "ggsegCIT168: CIT168 Subcortical and Amygdala Atlases for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegCIT168/",
   "codeRepository": "https://github.com/ggsegverse/ggsegCIT168",
   "issueTracker": "https://github.com/ggsegverse/ggsegCIT168/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -156,7 +157,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "1203.484KB",
+  "fileSize": "1118.606KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegCIT168/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegCIT168/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegCIT168/actions/workflows/R-CMD-check.yaml",
