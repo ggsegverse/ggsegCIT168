@@ -34,7 +34,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegCIT168
+URL: https://ggsegverse.github.io/ggsegCIT168/, https://github.com/ggsegverse/ggsegCIT168
 BugReports: https://github.com/ggsegverse/ggsegCIT168/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
