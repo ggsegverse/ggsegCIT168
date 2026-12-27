@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>CIT168 Subcortical Atlas for the ggsegverse Ecosystem • ggsegCIT168</title>
+<title>CIT168 Subcortical and Amygdala Atlases for the ggsegverse Ecosystem • ggsegCIT168</title>
 <script src="lightswitch.js"></script><script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/Inter-0.5.0/font.css" rel="stylesheet">
@@ -12,9 +12,9 @@
 <link href="deps/Montserrat-0.5.0/font.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="CIT168 Subcortical Atlas for the ggsegverse Ecosystem">
-<meta name="description" content="CIT168 probabilistic subcortical atlas (Pauli et al. 2018) for the ggseg ecosystem. Provides a ggseg_atlas object with 2D polygon geometry and 3D mesh data, covering the striatum, pallidum and the small midbrain and diencephalic nuclei, for use with ggseg and ggseg3d.">
-<meta property="og:description" content="CIT168 probabilistic subcortical atlas (Pauli et al. 2018) for the ggseg ecosystem. Provides a ggseg_atlas object with 2D polygon geometry and 3D mesh data, covering the striatum, pallidum and the small midbrain and diencephalic nuclei, for use with ggseg and ggseg3d.">
+<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="CIT168 Subcortical and Amygdala Atlases for the ggsegverse Ecosystem">
+<meta name="description" content="CIT168 probabilistic atlases for the ggsegverse: the subcortical atlas (Pauli et al. 2018) covering the striatum, pallidum and the small midbrain and diencephalic nuclei, and the amygdala nuclei atlas (Tyszka and Pauli 2016). Provides ggseg_atlas objects with 2D polygon geometry and 3D mesh data for use with ggseg and ggseg3d.">
+<meta property="og:description" content="CIT168 probabilistic atlases for the ggsegverse: the subcortical atlas (Pauli et al. 2018) covering the striatum, pallidum and the small midbrain and diencephalic nuclei, and the amygdala nuclei atlas (Tyszka and Pauli 2016). Provides ggseg_atlas objects with 2D polygon geometry and 3D mesh data for use with ggseg and ggseg3d.">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -26,7 +26,7 @@
 
     <a class="navbar-brand me-2" href="index.html">ggsegCIT168</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -63,14 +63,18 @@
 </h1></div>
 <!-- badges: start -->
 
-<p>The CIT168 probabilistic subcortical atlas for the ggsegverse.</p>
+<p>The CIT168 probabilistic subcortical and amygdala atlases for the ggsegverse.</p>
 <p>Pauli and colleagues built CIT168 from high-resolution 7 Tesla Human Connectome Project data. It gives 14 structures per hemisphere: the striatum and pallidum alongside the small midbrain and diencephalic nuclei that coarser atlases lump together as “ventral DC” — substantia nigra (pars compacta and pars reticulata), red nucleus, subthalamic nucleus, habenula and mammillary body.</p>
 <p>Labels keep the abbreviations the published lookup table uses, so they still match the source: <code>Pu_Left</code>, <code>SNc_PBP_VTA_Right</code>. The <code>region</code> column is those stripped of the hemisphere and lower-cased (<code>pu</code>, <code>snc pbp vta</code>), and a <code>name</code> column carries the spelled-out structure name for printing.</p>
+<p><code><a href="reference/cit168_amygdala.html">cit168_amygdala()</a></code> adds Tyszka and Pauli’s amygdala nuclei from the same template: 10 structures per hemisphere, each voxel taking the nucleus with the highest probability where it reaches 0.25, with the colours of the published label file. Its data are distributed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC BY-SA 4.0</a>, so derived figures and data carry the same share-alike terms.</p>
 <div class="section level2">
 <h2 id="atlas-citation">Atlas Citation<a class="anchor" aria-label="anchor" href="#atlas-citation"></a>
 </h2>
 <blockquote>
 <p>Pauli WM, Nili AN, Tyszka JM (2018). “A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei.” <em>Scientific Data</em>, 5, 180063. DOI: <a href="https://doi.org/10.1038/sdata.2018.63" class="external-link">10.1038/sdata.2018.63</a></p>
+</blockquote>
+<blockquote>
+<p>Tyszka JM, Pauli WM (2016). “In vivo delineation of subdivisions of the human amygdaloid complex in a high-resolution group template.” <em>Human Brain Mapping</em>, 37(11), 3979-3998. DOI: <a href="https://doi.org/10.1002/hbm.23289" class="external-link">10.1002/hbm.23289</a></p>
 </blockquote>
 <p>If you use this atlas in your work, please cite both the original atlas publication and the ggseg package:</p>
 <blockquote>
@@ -103,6 +107,9 @@
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="reference/cit168.html">cit168</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <p><img src="reference/figures/README-plot-2d-1.png" style="width:100.0%"></p>
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="reference/cit168_amygdala.html">cit168_amygdala</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
+<p><img src="reference/figures/README-plot-2d-amygdala-1.png" style="width:100.0%"></p>
 </div>
 <div class="section level2">
 <h2 id="code-of-conduct">Code of Conduct<a class="anchor" aria-label="anchor" href="#code-of-conduct"></a>

@@ -1,6 +1,7 @@
 # ggsegCIT168
 
-The CIT168 probabilistic subcortical atlas for the ggsegverse.
+The CIT168 probabilistic subcortical and amygdala atlases for the
+ggsegverse.
 
 Pauli and colleagues built CIT168 from high-resolution 7 Tesla Human
 Connectome Project data. It gives 14 structures per hemisphere: the
@@ -15,12 +16,25 @@ column is those stripped of the hemisphere and lower-cased (`pu`,
 `snc pbp vta`), and a `name` column carries the spelled-out structure
 name for printing.
 
+[`cit168_amygdala()`](https://ggsegverse.github.io/ggsegCIT168/reference/cit168_amygdala.md)
+adds Tyszka and Pauli’s amygdala nuclei from the same template: 10
+structures per hemisphere, each voxel taking the nucleus with the
+highest probability where it reaches 0.25, with the colours of the
+published label file. Its data are distributed under [CC BY-SA
+4.0](https://creativecommons.org/licenses/by-sa/4.0/), so derived
+figures and data carry the same share-alike terms.
+
 ## Atlas Citation
 
 > Pauli WM, Nili AN, Tyszka JM (2018). “A high-resolution probabilistic
 > in vivo atlas of human subcortical brain nuclei.” *Scientific Data*,
 > 5, 180063. DOI:
 > [10.1038/sdata.2018.63](https://doi.org/10.1038/sdata.2018.63)
+
+> Tyszka JM, Pauli WM (2016). “In vivo delineation of subdivisions of
+> the human amygdaloid complex in a high-resolution group template.”
+> *Human Brain Mapping*, 37(11), 3979-3998. DOI:
+> [10.1002/hbm.23289](https://doi.org/10.1002/hbm.23289)
 
 If you use this atlas in your work, please cite both the original atlas
 publication and the ggseg package:
@@ -66,6 +80,13 @@ plot(cit168())
 
 ![](reference/figures/README-plot-2d-1.png)
 
+``` r
+
+plot(cit168_amygdala())
+```
+
+![](reference/figures/README-plot-2d-amygdala-1.png)
+
 ## Code of Conduct
 
 Please note that the ggsegCIT168 project is released with a [Contributor
@@ -81,4 +102,6 @@ Brain atlases bundled in this package
 
 - [`cit168()`](https://ggsegverse.github.io/ggsegCIT168/reference/cit168.md)
   : CIT168 Reinforcement-Learning Subcortical Atlas
+- [`cit168_amygdala()`](https://ggsegverse.github.io/ggsegCIT168/reference/cit168_amygdala.md)
+  : CIT168 Amygdala Nuclei Atlas
 

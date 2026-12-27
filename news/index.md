@@ -1,5 +1,18 @@
 # Changelog
 
+## ggsegCIT168 0.2.0
+
+- Added
+  [`cit168_amygdala()`](https://ggsegverse.github.io/ggsegCIT168/reference/cit168_amygdala.md),
+  the CIT168 amygdala nuclei atlas (Tyszka & Pauli 2016, CC BY-SA 4.0):
+  10 structures per hemisphere from the maximum probability nucleus at a
+  0.25 floor, split into hemispheres at the midline, with the label
+  file’s colours, drawn in one axial and one coronal view. The
+  unassigned remainder (`AMY`) is one solid body per side and is kept as
+  its own label.
+- The build scripts share their helpers and each writes only its own
+  atlas into `R/sysdata.rda`.
+
 ## ggsegCIT168 0.1.1
 
 - The package describes itself as part of the ggsegverse
