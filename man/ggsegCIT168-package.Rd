@@ -4,9 +4,9 @@
 \name{ggsegCIT168-package}
 \alias{ggsegCIT168}
 \alias{ggsegCIT168-package}
-\title{ggsegCIT168: CIT168 Subcortical Atlas for the 'ggsegverse' Ecosystem}
+\title{ggsegCIT168: CIT168 Subcortical and Amygdala Atlases for the 'ggsegverse' Ecosystem}
 \description{
-CIT168 probabilistic subcortical atlas (Pauli et al. 2018) for the 'ggseg' ecosystem. Provides a 'ggseg_atlas' object with 2D polygon geometry and 3D mesh data, covering the striatum, pallidum and the small midbrain and diencephalic nuclei, for use with 'ggseg' and 'ggseg3d'.
+CIT168 probabilistic atlases for the 'ggsegverse': the subcortical atlas (Pauli et al. 2018) covering the striatum, pallidum and the small midbrain and diencephalic nuclei, and the amygdala nuclei atlas (Tyszka and Pauli 2016). Provides 'ggseg_atlas' objects with 2D polygon geometry and 3D mesh data for use with 'ggseg' and 'ggseg3d'.
 }
 \seealso{
 Useful links:

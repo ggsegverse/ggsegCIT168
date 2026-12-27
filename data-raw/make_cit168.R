@@ -27,6 +27,7 @@
 
 library(ggseg.extra)
 library(ggseg.formats)
+source(here::here("data-raw", "helpers.R"))
 
 future::plan(future::sequential)
 progressr::handlers("cli")
@@ -116,26 +117,6 @@ read_cit168_lut <- function() {
   )
 }
 
-# geom_brain() paints rows in order, so the last one lands on top. Sorting by
-# structure with the two sides adjacent keeps a structure at the same depth as
-# its contralateral twin, and the grey silhouette leads because it is the
-# background the rest sits on and the only geometry present in every view.
-draw_order <- function(atlas) {
-  drawn <- atlas_geom(atlas)$label
-  is_silhouette <- drawn %in% ggseg.formats::atlas_context(atlas)
-  by_structure <- function(x) {
-    x[order(
-      toupper(sub("_(Left|Right)$", "", x)),
-      toupper(x),
-      method = "radix"
-    )]
-  }
-  atlas_structure_reorder(
-    atlas,
-    c(by_structure(drawn[is_silhouette]), by_structure(drawn[!is_silhouette]))
-  )
-}
-
 cli::cli_h1("CIT168 subcortical")
 
 # Wiped rather than reused: contours left over from an earlier slab layout are
@@ -157,14 +138,14 @@ RNifti::writeNifti(RNifti::asNifti(out, reference = vol), shifted)
 
 merged <- prepare_subcortical_mni152(
   input_volume = shifted,
-  labels = lut$idx,
+  idx = lut$idx,
   lut = lut,
   output_file = file.path(work_dir, "cit168_in_aseg.nii.gz")
 )
 
-slabs <- subcortical_slabs(
+slabs <- subcortical_views(
   merged$volume,
-  labels = lut$idx,
+  idx = lut$idx,
   coronal = 2,
   axial = 2,
   pad = 2
@@ -174,7 +155,7 @@ raw <- create_subcortical_from_volume(
   input_volume = merged,
   atlas_name = "cit168",
   output_dir = work_dir,
-  slabs = slabs,
+  views = slabs,
   skip_existing = FALSE,
   cleanup = FALSE
 )
@@ -223,9 +204,9 @@ cit168 <- raw |>
   ) |>
   atlas_view_gather() |>
   atlas_dilate(0.6, exclude = ggseg.formats::context()) |>
-  atlas_simplify(keep = 0.2, labels = ggseg.formats::context()) |>
+  atlas_simplify(keep = 0.2, pattern = ggseg.formats::context()) |>
   atlas_simplify(keep = 0.35, exclude = ggseg.formats::context()) |>
-  atlas_smooth(smoothness = 0.3, labels = ggseg.formats::context()) |>
+  atlas_smooth(smoothness = 0.3, pattern = ggseg.formats::context()) |>
   atlas_smooth(smoothness = 0.9, exclude = ggseg.formats::context()) |>
   # The two slabs that between them draw all 28 parcels, one of each plane.
   # The other two repeated what these already show.
@@ -255,5 +236,4 @@ cli::cli_alert_success(
    {length(atlas_views(cit168))} views"
 )
 
-.cit168 <- cit168
-usethis::use_data(.cit168, internal = TRUE, overwrite = TRUE, compress = "xz")
+save_internal(.cit168 = cit168)
