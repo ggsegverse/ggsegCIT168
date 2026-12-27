@@ -66,6 +66,7 @@ pak::pak("ggsegverse/ggsegCIT168")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCIT168)
 
 plot(cit168())
