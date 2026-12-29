@@ -36,5 +36,12 @@ probabilistic in vivo atlas of human subcortical brain nuclei.
 \emph{Scientific Data}, 5, 180063.
 (\doi{10.1038/sdata.2018.63})
 }
+\seealso{
+Other ggseg_atlases:
+\code{\link[=cit168_amygdala]{cit168_amygdala()}}
+
+Other subcortical_atlases:
+\code{\link[=cit168_amygdala]{cit168_amygdala()}}
+}
 \concept{ggseg_atlases}
 \concept{subcortical_atlases}

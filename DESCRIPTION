@@ -1,6 +1,6 @@
 Package: ggsegCIT168
-Title: CIT168 Subcortical Atlas for the 'ggsegverse' Ecosystem
-Version: 0.1.1
+Title: CIT168 Subcortical and Amygdala Atlases for the 'ggsegverse' Ecosystem
+Version: 0.2.0
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -11,10 +11,11 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     comment = c(ORCID = "0000-0001-9997-9156")),
             person("Center for Lifespan Changes in Brain and Cognition (LCBC), University of Oslo",
                     role = "cph"))
-Description: CIT168 probabilistic subcortical atlas (Pauli et al. 2018) for
-    the 'ggseg' ecosystem. Provides a 'ggseg_atlas' object with 2D polygon
-    geometry and 3D mesh data, covering the striatum, pallidum and the small
-    midbrain and diencephalic nuclei, for use with 'ggseg' and 'ggseg3d'.
+Description: CIT168 probabilistic atlases for the 'ggsegverse': the
+    subcortical atlas (Pauli et al. 2018) covering the striatum, pallidum
+    and the small midbrain and diencephalic nuclei, and the amygdala nuclei
+    atlas (Tyszka and Pauli 2016). Provides 'ggseg_atlas' objects with 2D
+    polygon geometry and 3D mesh data for use with 'ggseg' and 'ggseg3d'.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Depends:
@@ -33,9 +34,9 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegCIT168
+URL: https://ggsegverse.github.io/ggsegCIT168/, https://github.com/ggsegverse/ggsegCIT168
 BugReports: https://github.com/ggsegverse/ggsegCIT168/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
 Config/Needs/website: ggsegverse/ggseg.docs
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1

@@ -19,3 +19,5 @@ data-raw/cit168/
 # Published source volume is tracked so the build script can be re-run from a
 # fresh clone.
 !data-raw/source/*.nii.gz
+
+data-raw/cit168_amygdala/
